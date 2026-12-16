@@ -3,133 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2048 隐私政策</title>
+<title>数字合并 隐私政策 · Number Merge Privacy Policy</title>
 <style>
   :root {
-    --bg: #f6f2ec;
-    --card: #ffffff;
-    --text: #3d3831;
-    --muted: #8d857a;
-    --line: #e4dbce;
-    --accent: #b06a3b;
+    --bg: #f6f2ec; --card: #ffffff; --text: #3d3831; --muted: #8d857a;
+    --line: #e4dbce; --accent: #b06a3b;
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0;
-    padding: 0 20px 64px;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.85 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    margin: 0; padding: 0 20px 56px; background: var(--bg); color: var(--text);
+    font: 16px/1.85 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   .wrap { max-width: 720px; margin: 0 auto; }
-  header { padding: 56px 0 28px; border-bottom: 1px solid var(--line); }
-  h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: -0.5px; }
-  .meta { color: var(--muted); font-size: 14px; }
+  header { padding: 44px 0 22px; border-bottom: 1px solid var(--line); position: relative; }
+  .lang-btn {
+    position: absolute; top: 40px; right: 0;
+    padding: 5px 14px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); color: var(--accent); font-size: 13px; cursor: pointer;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.5px; }
+  .meta { color: var(--muted); font-size: 13px; }
   .lead {
-    margin: 28px 0 36px;
-    padding: 18px 20px;
-    background: var(--card);
-    border-left: 3px solid var(--accent);
-    border-radius: 4px;
-    font-size: 16px;
+    margin: 26px 0 32px; padding: 16px 18px; background: var(--card);
+    border-left: 3px solid var(--accent); border-radius: 4px;
   }
-  section { margin: 0 0 30px; }
-  h2 {
-    margin: 0 0 10px;
-    font-size: 17px;
-    font-weight: 600;
-    color: var(--accent);
-  }
-  p { margin: 0 0 10px; }
-  ul { margin: 6px 0 10px; padding-left: 22px; }
-  li { margin-bottom: 6px; }
+  section { margin: 0 0 26px; }
+  h2 { margin: 0 0 8px; font-size: 17px; font-weight: 600; color: var(--accent); }
+  p { margin: 0 0 8px; }
+  ul { margin: 4px 0 8px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
   code {
-    padding: 1px 6px;
-    background: #efe8dd;
-    border-radius: 3px;
-    font-size: 14px;
+    padding: 1px 6px; background: #efe8dd; border-radius: 3px; font-size: 14px;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   }
   footer {
-    margin-top: 48px;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 13px;
+    margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px;
   }
+  .hidden { display: none; }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #16181c;
-      --card: #1e2126;
-      --text: #ddd9d3;
-      --muted: #8b8d92;
-      --line: #2b2f36;
-      --accent: #d09060;
+      --bg: #16181c; --card: #1e2126; --text: #ddd9d3; --muted: #8b8d92;
+      --line: #2b2f36; --accent: #d09060;
     }
     code { background: #26292f; }
+  }
+  @media (max-width: 520px) {
+    h1 { font-size: 22px; }
+    .lang-btn { top: 35px; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>2048 隐私政策</h1>
-    <div class="meta">适用于华为手表应用「2048」 · 最后更新：2026 年 12 月 12 日</div>
+    <button class="lang-btn" id="langBtn" onclick="toggleLang()">English</button>
+    <h1 id="title">数字合并 隐私政策</h1>
+    <div class="meta" id="meta">最后更新：2026 年 12 月 12 日</div>
   </header>
 
-  <p class="lead">
-    一句话说明：本应用完全离线运行，不收集、不上传任何个人信息。下面逐项列出细节。
-  </p>
+  <main id="zh">
+    <p class="lead">数字合并是一款离线运行的休闲益智应用，不收集、不上传任何个人信息。下面逐项列出细节。</p>
 
-  <section>
-    <h2>一、我们收集哪些信息</h2>
-    <p>本应用不收集任何个人信息。没有账号体系，不需要登录或注册，不获取姓名、手机号、位置、通讯录、健康数据等任何内容。</p>
-  </section>
+    <section>
+      <h2>一、我们收集哪些信息</h2>
+      <p>本应用不收集任何个人信息。没有账号体系，不需要登录或注册，不获取姓名、手机号、位置、通讯录、健康数据等任何内容。</p>
+    </section>
 
-  <section>
-    <h2>二、应用申请的权限</h2>
-    <p>本应用仅申请一项权限：</p>
-    <ul>
-      <li><code>ohos.permission.VIBRATE</code>（震动）—— 当棋盘上产生新数字时，触发一次约 8 毫秒的轻震动，让用户不看屏幕也能确认操作已生效。</li>
-    </ul>
-    <p>该权限仅用于驱动手表马达，不涉及任何个人数据，也不会读取或写入设备上的其他信息。</p>
-  </section>
+    <section>
+      <h2>二、应用申请的权限</h2>
+      <p>本应用仅申请一项权限：</p>
+      <ul>
+        <li><code>ohos.permission.VIBRATE</code>（震动）—— 当棋盘上产生新数字时，触发一次约 8 毫秒的轻震动反馈。</li>
+      </ul>
+      <p>该权限仅用于驱动手表马达，不涉及任何个人数据。</p>
+    </section>
 
-  <section>
-    <h2>三、数据存储</h2>
-    <p>本应用会在手表本地保存一项数据：<strong>历史最高分</strong>。</p>
-    <p>该数值通过系统提供的本地偏好存储（Preferences）保存在应用自己的沙箱目录内，不会上传到任何服务器。卸载应用或清除应用数据后，该记录随之删除。</p>
-  </section>
+    <section>
+      <h2>三、数据存储</h2>
+      <p>本应用会在手表本地保存一项数据：<strong>历史最高分</strong>。它保存在应用自己的沙箱目录内，不会上传到任何服务器；卸载应用或清除应用数据后即被删除。</p>
+    </section>
 
-  <section>
-    <h2>四、第三方共享</h2>
-    <p>本应用不包含任何第三方 SDK、广告组件或统计分析工具，不会向任何第三方共享、转让或公开披露用户信息。</p>
-  </section>
+    <section>
+      <h2>四、第三方共享</h2>
+      <p>本应用不包含任何第三方 SDK、广告组件或统计分析工具，不会向任何第三方共享、转让或公开披露用户信息。</p>
+    </section>
 
-  <section>
-    <h2>五、网络与账号</h2>
-    <p>本应用完全离线运行，不发起任何网络请求，不需要网络权限，不使用华为账号或其他第三方账号登录。</p>
-  </section>
+    <section>
+      <h2>五、网络与账号</h2>
+      <p>本应用完全离线运行，不发起任何网络请求，不需要网络权限，不使用任何账号登录。</p>
+    </section>
 
-  <section>
-    <h2>六、儿童隐私</h2>
-    <p>本应用不收集任何用户信息，因此也不涉及儿童个人信息的收集、使用或披露。</p>
-  </section>
+    <section>
+      <h2>六、儿童隐私</h2>
+      <p>本应用不收集任何用户信息，因此也不涉及儿童个人信息的收集、使用或披露。</p>
+    </section>
 
-  <section>
-    <h2>七、政策更新</h2>
-    <p>如果本政策发生变更，我们会更新本页面顶部的日期。若变更涉及数据处理方式的实质性调整，会在应用更新说明中一并告知。</p>
-  </section>
+    <section>
+      <h2>七、政策更新</h2>
+      <p>如果本政策发生变更，我们会更新本页面顶部的日期。</p>
+    </section>
 
-  <section>
-    <h2>八、联系方式</h2>
-    <p>如对本隐私政策有任何疑问，可通过 AppGallery 应用详情页中提供的开发者联系方式与我们联系。</p>
-  </section>
+    <section>
+      <h2>八、联系方式</h2>
+      <p>如对本隐私政策有任何疑问，请通过 AppGallery 应用详情页提供的开发者联系方式与我们联系。</p>
+    </section>
 
-  <footer>
-    © 2026 2048 · 本页面为应用上架所需的隐私政策说明
-  </footer>
+    <footer>© 2026 数字合并 · 本页面为应用上架所需的隐私政策说明</footer>
+  </main>
+
+  <main id="en" class="hidden">
+    <p class="lead">Number Merge is an offline casual puzzle app. It does not collect or upload any personal information. Details are listed below.</p>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <p>The app collects no personal information. There is no account system and no login or registration; no name, phone number, location, contacts, health data or any other content is accessed.</p>
+    </section>
+
+    <section>
+      <h2>2. Permissions</h2>
+      <p>The app requests only one permission:</p>
+      <ul>
+        <li><code>ohos.permission.VIBRATE</code> — a gentle ~8 ms haptic tap when a new tile appears on the board.</li>
+      </ul>
+      <p>This permission only drives the watch motor and involves no personal data.</p>
+    </section>
+
+    <section>
+      <h2>3. Data Storage</h2>
+      <p>The app stores one item locally on the watch: <strong>the best score</strong>. It stays inside the app's own sandbox, is never uploaded to any server, and is removed when the app is uninstalled or its data is cleared.</p>
+    </section>
+
+    <section>
+      <h2>4. Third Parties</h2>
+      <p>The app contains no third-party SDKs, advertising components or analytics tools. No user information is shared, transferred or disclosed to any third party.</p>
+    </section>
+
+    <section>
+      <h2>5. Network &amp; Account</h2>
+      <p>The app runs fully offline, makes no network requests, requires no network permission and uses no account login.</p>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>The app collects no user information at all, so no children's personal data is collected, used or disclosed.</p>
+    </section>
+
+    <section>
+      <h2>7. Policy Updates</h2>
+      <p>If this policy changes, we will update the date at the top of this page.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>For any questions about this privacy policy, please contact the developer via the contact details shown on the app's AppGallery detail page.</p>
+    </section>
+
+    <footer>© 2026 Number Merge · This page is the privacy policy required for store listing</footer>
+  </main>
 </div>
+
+<script>
+  var lang = 'zh';
+  function toggleLang() {
+    lang = lang === 'zh' ? 'en' : 'zh';
+    document.getElementById('zh').className = lang === 'zh' ? '' : 'hidden';
+    document.getElementById('en').className = lang === 'en' ? '' : 'hidden';
+    document.getElementById('title').textContent = lang === 'zh' ? '数字合并 隐私政策' : 'Number Merge Privacy Policy';
+    document.getElementById('meta').textContent = lang === 'zh' ? '最后更新：2026 年 12 月 12 日' : 'Last updated: December 12, 2026';
+    document.getElementById('langBtn').textContent = lang === 'zh' ? 'English' : '中文';
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+</script>
 </body>
 </html>
